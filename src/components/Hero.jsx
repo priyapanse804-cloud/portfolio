@@ -104,7 +104,8 @@ const Hero = ({ darkMode }) => {
             transition={{ duration: 0.8 }}
             className={`max-w-xl text-lg sm:text-xl mb-8 leading-relaxed ${theme.textSecondary}`}
           >
-            I am an enthusiastic Full Stack Developer with hands-on experience in building scalable web applications using the MERN stack. I develop full-stack applications with authentication, REST APIs, and dynamic front-end interfaces.
+            Passionate Full Stack Developer with hands-on experience in the MERN Stack (MongoDB, Express.js, React.js, Node.js) and Next.js. Skilled in building responsive, scalable web applications, developing RESTful APIs, implementing JWT authentication, performing CRUD operations, integrating MongoDB databases, and creating clean, user-friendly interfaces with Tailwind CSS. Proficient in API testing with Postman, Git/GitHub, and focused on writing clean, maintainable code while optimizing performance and delivering seamless user experiences.
+
           </motion.p>
 
           {/* Buttons */}

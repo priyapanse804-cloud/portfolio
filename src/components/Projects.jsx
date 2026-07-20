@@ -1,32 +1,50 @@
 import { motion } from "framer-motion";
 import freelencer from "../assets/freelencer.png";
-import foodblog from "../assets/food-blog.webp";
-import myshop from "../assets/myshop.jpeg";
-
+import foodblog from "../assets/foodblog.png";
+import chat from "../assets/chat.png"
+import pass from "../assets/pass.png"
+import bitlink from "../assets/bitlink.png"
 const Projects = ({ darkMode }) => {
   const projects = [
     {
-      title: "Food Blog (Full Stack)",
-      desc: "A full stack food blog app with authentication, add recipe, edit & delete feature.",
-      image: foodblog,
-      tech: ["React", "Node.js", "Express", "MongoDB"],
-      github: "https://github.com/priyapanse804-cloud/recipe-frontend",
-      live: "https://recipe-frontend-brown.vercel.app",
-    },
-    {
-      title: "Freelancer Marketplace",
-      desc: "Responsive freelancer hiring platform UI with profile cards, pricing and skill tags.",
-      image: freelencer,
-      tech: ["React", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/YOUR_USERNAME/freelancer-app",
-    },
-    {
-      title: "MyShop",
-      desc: "E-commerce UI with product listing, cart design and responsive layout.",
-      image: myshop,
-      tech: ["React", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/priyapanse804-cloud/MyShop",
-    },
+  title: "Food Blog (Full Stack)",
+  desc: "A full-stack food blog application with user authentication, allowing users to register and log in to access features. Authenticated users can create, read, update, and delete recipes, view detailed recipe information, and mark recipes as favorites. Unauthorized users cannot access recipes or their details.",
+  image: foodblog,
+  tech: ["Reactjs", "Tailwind CSS","html", "Authetication","Node.js", "Express", "MongoDB","Jwt"],
+  github: "https://github.com/priyapanse804-cloud/recipe-frontend",
+  live: "https://recipe-frontend-brown.vercel.app",
+},
+  {
+  title: "Freelancer Marketplace",
+  desc: "A responsive frontend freelancer marketplace UI where users can explore freelancer profiles, check availability status, view pricing, and browse skills. It includes interactive profile cards, filtering options, and a clean, user-friendly design for hiring exploration.",
+  image: freelencer,
+  tech: ["js", "Tailwind CSS", "Framer Motion"],
+  github: "https://github.com/YOUR_USERNAME/freelancer-app",
+},
+   {
+  title: "Chat-app",
+  desc: "A real-time chat application that allows users to send and receive messages instantly. It supports creating, joining, and deleting groups, along with add/remove members functionality and real-time notifications for messages and activities.",
+  tech: ["Reactjs", "Tailwind CSS","html", "socket.io","Authetication","Node.js", "Express", "MongoDB","Jwt"],
+  image: chat,
+  github: "https://github.com/priyapanse804-cloud/chataap-frontend",
+},
+ {
+  title: "Password Manager",
+  desc: "A secure password management application that allows users to store, manage, and organize their credentials efficiently. Users can save website URLs, usernames, and passwords, with all data securely stored in a MongoDB database. The application provides features like  editing, deleting, and copying passwords with an intuitive user interface.",
+   image: pass,
+  tech: ["Next.js",  "Tailwind CSS", "MongoDB",  "Node.js"],
+  github: "https://github.com/priyapanse804-cloud/passwordmanage",
+  live: "https://passwordmanage-teal.vercel.app/",
+},
+{
+  title: "Bitlink (ShortURL)",
+  desc: "A URL shortening web application built with Next.js that enables users to generate short, shareable links from long URLs. The application features a modern Home page, an About page, and quick navigation to the URL shortening interface. Shortened URLs are stored in a MongoDB database for efficient management, providing a fast, responsive, and user-friendly experience.",
+  image: bitlink,
+  tech: ["Next.js", "Tailwind CSS", "MongoDB", "Node.js"],
+  github: "https://github.com/priyapanse804-cloud/shorturl",
+  live: "https://shorturl-kappa-two.vercel.app/shorten",
+}
+
   ];
 
   // 🔥 Stagger Animation

@@ -65,7 +65,7 @@ const About = ({ darkMode }) => {
           My name is Priya Panse, and I am a Computer Science Engineering student with a strong interest in web development. 
           I  am currently pursuing my B.Tech in Computer Science. 
           I have learned Full Stack Web Development with hands-on practice in React, Redux, Tailwind CSS, Node.js, Express, and MongoDB. 
-          I built projects including a full stack food blog application and responsive frontend applications. 
+          I built projects including a full stack application and responsive frontend applications. 
           I am passionate about learning new technologies, improving my coding skills, and building modern, user-friendly web applications that solve real-world problems.  
           </p>
 
